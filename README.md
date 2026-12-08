@@ -4,7 +4,7 @@ In this project, I am following Kelsey Hightower's `Kubernetes The Hard Way` gui
 
 I think this project will be very instructive, and the feedback I have heard so far supports that.
 
-This project is not intended to be yet another fork of "Kubernetes The Hard Way." Instead, I plan to share my impressions after completing the cluster: what I learned, what I found easy or difficult—in short, my overall thoughts on the project.
+This project is not intended to be yet another fork of "Kubernetes The Hard Way." Instead, I plan to share my impressions after completing the cluster: what I learned, what I found easy or difficult-in short, my overall thoughts on the project.
 
 You can find the original repository here: https://github.com/kelseyhightower/kubernetes-the-hard-way
 
